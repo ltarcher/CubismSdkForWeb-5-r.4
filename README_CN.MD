@@ -151,7 +151,9 @@
 
 ### 默认模型
 
-示例默认加载的第一个模型是 Haru。可以通过修改 [Samples/TypeScript/Demo/src/lappdefine.ts](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts) 文件中的 [ModelDir](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts#L46-L54) 数组顺序来更改默认模型。
+示例默认加载的第一个模型是 Haru。这是因为 [ModelDir](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts#L46-L54) 数组中的第一个元素是 'Haru'。可以通过修改 [Samples/TypeScript/Demo/src/lappdefine.ts](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts) 文件中的 [ModelDir](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts#L46-L54) 数组顺序来更改默认模型。
+
+> 注意：直接修改 [_sceneIndex](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lapplive2dmanager.ts#L188-L188) 的初始值无法永久改变默认模型，因为该值在 [LAppLive2DManager](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lapplive2dmanager.ts#L23-L196) 实例化时会被重置为 0。
 
 ### 模型切换
 
@@ -159,7 +161,6 @@
 
 1. **修改默认模型**：
    - 修改 [ModelDir](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts#L46-L54) 数组中的模型顺序，将想要作为默认的模型放在数组首位
-   - 或者修改 [_sceneIndex](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lapplive2dmanager.ts#L188-L188) 的初始值来指定默认加载的模型索引
 
 2. **运行时切换**：
    - 在示例运行时，点击右上角的齿轮图标可以循环切换模型
