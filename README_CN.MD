@@ -143,4 +143,32 @@
 如果您想在用户之间就如何使用 Cubism SDK 提出建议或询问问题，请使用论坛。
 
 - [Live2D Creator's Forum](https://community.live2d.com/)
-- [Live2D 公式クリエイターズフォーラム (日文)](https://creatorsforum.live2d.com/)
+- [Live2D 官方创作者论坛](https://creatorsforum.live2d.com/)
+
+## 示例模型说明
+
+当前示例包含了多个预设的 Live2D 模型，包括 Haru、Hiyori、Mark、Natori、Rice、Mao 和 Wanko。
+
+### 默认模型
+
+示例默认加载的第一个模型是 Haru。可以通过修改 [Samples/TypeScript/Demo/src/lappdefine.ts](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts) 文件中的 [ModelDir](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts#L46-L54) 数组顺序来更改默认模型。
+
+### 模型切换
+
+有两种方式可以切换模型：
+
+1. **修改默认模型**：
+   - 修改 [ModelDir](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts#L46-L54) 数组中的模型顺序，将想要作为默认的模型放在数组首位
+   - 或者修改 [_sceneIndex](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lapplive2dmanager.ts#L188-L188) 的初始值来指定默认加载的模型索引
+
+2. **运行时切换**：
+   - 在示例运行时，点击右上角的齿轮图标可以循环切换模型
+   - 也可通过编程方式调用 `nextScene()` 或 `changeScene(index)` 方法切换到指定模型
+
+### 添加新模型
+
+要添加自己的模型：
+
+1. 将模型文件夹放入 [Samples/Resources](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/Resources) 目录
+2. 在 [ModelDir](file:///d:/develop/Live2D/CubismSdkForWeb-5-r.4/Samples/TypeScript/Demo/src/lappdefine.ts#L46-L54) 数组中添加对应模型文件夹的名称
+3. 确保模型文件夹内包含正确命名的 `.model3.json` 文件（应与文件夹同名）
